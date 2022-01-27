@@ -1,6 +1,6 @@
 本章简要介绍 ***Game Maker 8.2*** 的更新内容。<br>
 ***Game Maker 8.2*** 是由 renex 和 Floogle 基于 GM8.1 优化而来的，目前的开发工作仍然没有结束，因此也没有推出公开的版本。<br>
-如果你希望体验测试版本，请进入他们的 [*Discord 开发频道*](https://discord.gg/P2hdajXnQk)。
+如果你希望体验测试版本，请加入他们的 [*Discord 开发频道*](https://discord.gg/P2hdajXnQk)。
 
 # 更简洁有力的界面
 相比 GM8/8.1 版本，8.2 的界面整体更为简洁。<br>
