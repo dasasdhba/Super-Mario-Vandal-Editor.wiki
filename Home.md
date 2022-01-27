@@ -1,1 +1,6 @@
-Welcome to the Super-Mario-Vandal-Editor wiki!
+这里是 **Super Mario Vandal Editor** 的说明文档。<br>
+关于本项目的介绍和 Credits 等内容，请查阅项目的 README.md 文件，此处不再重复。<br>
+
+# 目录
+1. [Game Maker 8.2](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/Game-Maker-8.2)
+2. [开发环境部署](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2)
