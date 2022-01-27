@@ -6,9 +6,9 @@
 1. [Game Maker 8.2](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/Game-Maker-8.2)
 2. [开发环境部署](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2)
 
-## 编辑
-
-
 ## 开发
 1. [全局事件](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E5%85%A8%E5%B1%80%E4%BA%8B%E4%BB%B6)
 2. [物理引擎](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E7%89%A9%E7%90%86%E5%BC%95%E6%93%8E)
+3. [音频系统](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E9%9F%B3%E9%A2%91%E7%B3%BB%E7%BB%9F)
+
+## 编辑
