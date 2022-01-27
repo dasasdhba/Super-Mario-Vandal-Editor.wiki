@@ -11,5 +11,6 @@
 2. [物理引擎](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E7%89%A9%E7%90%86%E5%BC%95%E6%93%8E)
 3. [音频系统](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E9%9F%B3%E9%A2%91%E7%B3%BB%E7%BB%9F)
 4. [背景系统](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E8%83%8C%E6%99%AF%E7%B3%BB%E7%BB%9F)
+5. [敌人系统](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E6%95%8C%E4%BA%BA%E7%B3%BB%E7%BB%9F)
 
 ## 编辑
