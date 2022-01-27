@@ -10,5 +10,6 @@
 1. [全局事件](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E5%85%A8%E5%B1%80%E4%BA%8B%E4%BB%B6)
 2. [物理引擎](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E7%89%A9%E7%90%86%E5%BC%95%E6%93%8E)
 3. [音频系统](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E9%9F%B3%E9%A2%91%E7%B3%BB%E7%BB%9F)
+4. [背景系统](https://github.com/dasasdhba/Super-Mario-Vandal-Editor/wiki/%E8%83%8C%E6%99%AF%E7%B3%BB%E7%BB%9F)
 
 ## 编辑
